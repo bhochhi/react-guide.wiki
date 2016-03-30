@@ -1,5 +1,5 @@
 
-#####[Simple React](https://github.com/bhochhi/react-guide/tree/master/examples/simple-react)
+#####[Simple React](https://github.com/bhochhi/react-guide/tree/v-simple-component/examples/simple-react)
 This is to show how simply you can extends the html using just react. The directives are written in JSX and transformed to js in browser using babel.
 
 #####[React rendering view when data changes](https://github.com/bhochhi/react-guide/tree/v-input-update)
